@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>  Employee Management System</h1>
+
+    <div class="main-container">
+
+        <!-- FORM SECTION -->
+        <div class="card form-card">
+            <h2>Add Employee</h2>
+
+            <form>
+                <input type="text" placeholder="Employee ID">
+                <input type="text" placeholder="Full Name">
+                <input type="date">
+                <input type="text" placeholder="Department">
+                <input type="text" placeholder="Skill">
+                <input type="password" placeholder="Password">
+
+                <div class="btn-group">
+                    <button class="add">Add</button>
+                    <button type="button" class="update">Update</button>
+                    <button type="button" class="delete">Delete</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- TABLE SECTION -->
+        <div class="card table-card">
+            <h2>Employee Records</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>DOB</th>
+                        <th>Department</th>
+                        <th>Skill</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>EMP101</td>
+                        <td>Gandhi</td>
+                        <td>12-05-1999</td>
+                        <td>HR</td>
+                        <td>Python</td>
+                    </tr>
+                    <tr>
+                        <td>EMP102</td>
+                        <td>Priyanka</td>
+                        <td>21-08-1998</td>
+                        <td>IT</td>
+                        <td>Management</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+</body>
+</html>
